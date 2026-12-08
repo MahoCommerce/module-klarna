@@ -365,8 +365,7 @@ class Klarna_Payments_Model_Api_Builder_Kasper extends Klarna_Core_Model_Api_Bui
                 'customer_data' => $customerUpdateData,
             ],
         );
-        $customerData = $customerUpdateData->getData('customer_info');
-        return count($customerData) > 0 ? $customerData : false;
+        return $customerUpdateData->getData('customer_info');
     }
 
     /**

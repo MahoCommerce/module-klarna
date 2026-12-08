@@ -277,7 +277,7 @@ class Klarna_Core_Helper_Data extends Mage_Core_Helper_Abstract
      *
      * @param string|null $code
      *
-     * @return Varien_Object|array
+     * @return ($code is null ? array : Varien_Object)
      * @throws Klarna_Core_Model_Api_Exception
      */
     public function getApiVersion($code = null)
