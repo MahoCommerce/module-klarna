@@ -29,7 +29,7 @@ class Klarna_Payments_Model_Filter
                 $method = $construction[1] . 'Directive';
                 $replacedValue = $value;
                 if (method_exists($this, $method)) {
-                    $replacedValue = $this->$method($construction);
+                    $replacedValue = $this->{$method}($construction);
                 }
 
                 $value = str_replace($construction[0], $replacedValue, $value);
